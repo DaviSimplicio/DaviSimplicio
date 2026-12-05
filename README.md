@@ -30,7 +30,11 @@ Small systems that solve a real operational problem and are easy to check. Most 
 
 ## How I work
 
-I start from the problem, write down the rules, build, and then check the result with tests and by reading the output.
+I start by understanding the business process before I write code. I map how the work flows, where the limits are, who does each step, and what the people involved really expect from the system. Then I write the rules down, build, and check the result with tests and by reading the output.
+
+I think about scale and design from the start, so the solution fits what the business needs today and can grow without a rewrite.
+
+Following the flow also shows me where a system can be misused or attacked. I look at who can reach each step, how requests are authenticated, how secrets are handled, and where a second factor such as a one time code makes sense. This is an area I am still learning. In my projects I already verify webhook signatures and keep humans in the loop for sensitive actions.
 
 ## Contact
 
