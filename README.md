@@ -1,14 +1,18 @@
-# Hi, I'm Davi 👋
+# Davi Simplicio
 
-I'm a Systems Analysis and Development student at PUCRS, based in Florianópolis, Brazil. I'm early in my career and I'm looking for automation and backend roles where I can learn from experienced engineers.
+I'm a Systems Analysis and Development student at PUCRS, based in Florianópolis, Brazil. I'm early in my career and I'm looking for backend and automation roles where I can learn from experienced engineers and ship useful work.
 
 ## What I like to build
 
-Small systems that solve a real operational problem and are easy to check. Most of my projects use Python, SQL and FastAPI, run on synthetic data and come with tests. Many of them hand the decision to a person when the system is not sure.
+Small systems that solve a real operational problem and are easy to check. Most of my projects use Python and SQL, run on synthetic data and come with tests. When a system is not sure about something, it hands the decision to a person instead of guessing.
 
 ## What I work with
 
-Python, SQL, SQLite, PostgreSQL, FastAPI, pytest, Git, GitHub Actions, n8n and Ollama for local language models. I'm still learning Java and Spring Boot, and I have a few small projects in both.
+* Languages: Python, SQL, and Java (still learning)
+* Data: SQLite, PostgreSQL
+* Backend: FastAPI, Spring Boot (learning), REST APIs, webhooks, retries and idempotency
+* Quality: pytest, JUnit, GitHub Actions
+* Tools: Git, Ollama for local language models
 
 ## Good places to start
 
@@ -19,10 +23,17 @@ Python, SQL, SQLite, PostgreSQL, FastAPI, pytest, Git, GitHub Actions, n8n and O
 * [payment-event-ledger](https://github.com/DaviSimplicio/payment-event-ledger) checks Stripe webhook signatures and reconciles invoice payments
 * [workflow-health-monitor](https://github.com/DaviSimplicio/workflow-health-monitor) alerts when an automation stops and when it recovers
 
+## Java practice
+
+* [reserva-estoque](https://github.com/DaviSimplicio/reserva-estoque) stock reservation with JDBC, concurrency control and JUnit tests
+* [api-chamados](https://github.com/DaviSimplicio/api-chamados) support ticket API with Spring Boot and a state machine
+
 ## How I work
 
-I use AI tools to help me write and review code, and I check the result with tests and by reading it. Each project says what it does and what it does not do.
+I start from the problem, write down the rules, build, and then check the result with tests and by reading the output. I use AI tools to help write and review code, and I make sure I understand what I keep.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/davilssimplicio/) · [HEI Studio](https://heistudio.tech) (my studio, in Portuguese)
+* LinkedIn: [davilssimplicio](https://www.linkedin.com/in/davilssimplicio/)
+* Email: davisimplicio12@gmail.com
+* HEI Studio, my studio (in Portuguese): [heistudio.tech](https://heistudio.tech)
