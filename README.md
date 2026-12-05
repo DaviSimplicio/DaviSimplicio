@@ -4,11 +4,11 @@ I'm a Systems Analysis and Development student at PUCRS, based in Florianópolis
 
 ## What I like to build
 
-Small systems that solve a real operational problem and are easy to check. Most of my projects use Python and SQL, run on synthetic data and come with tests. I focus on understanding how a whole system fits together, and I am going deep on SQL. When a system is not sure about something, it hands the decision to a person instead of guessing.
+Small systems that solve a real operational problem and are easy to check. Most of my projects use Python and SQL, run on synthetic data and come with tests. I care about the business rules behind a system and how its parts fit together, and I am going deep on SQL. When a system is not sure about something, it hands the decision to a person instead of guessing.
 
 ## What I work with
 
-* Languages: Python and SQL, plus TypeScript and Java, which I am studying and building with
+* Languages: Python, SQL and Java, and I am studying TypeScript
 * Data: SQLite, PostgreSQL
 * Backend: FastAPI, Spring Boot (learning), REST APIs, webhooks, retries and idempotency
 * Quality: pytest, JUnit, GitHub Actions
