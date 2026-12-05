@@ -30,10 +30,11 @@ Small systems that solve a real operational problem and are easy to check. Most 
 
 ## How I work
 
-I start from the problem, write down the rules, build, and then check the result with tests and by reading the output. I use AI tools to help write and review code, and I make sure I understand what I keep.
+I start from the problem, write down the rules, build, and then check the result with tests and by reading the output.
 
 ## Contact
 
 * LinkedIn: [davilssimplicio](https://www.linkedin.com/in/davilssimplicio/)
 * Email: davisimplicio12@gmail.com
 * HEI Studio, my studio (in Portuguese): [heistudio.tech](https://heistudio.tech)
+
